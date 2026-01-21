@@ -1,0 +1,17 @@
+gamehub/
+├── backend/
+│   ├── src/
+│   │   ├── routes/
+│   │   │   └── games.routes.js
+│   │   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   └── GameForm.jsx
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   └── package.json
+│
+└── README.md
